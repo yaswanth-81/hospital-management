@@ -1,0 +1,30 @@
+.home {
+  max-width: 720px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+  color: #172b4d;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #145da0;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+  color: #52657a;
+}
+
+h2 {
+  margin-top: 2.5rem;
+}
+
+ul {
+  padding-left: 1.25rem;
+  line-height: 2;
+}
+
+a {
+  color: #145da0;
+}

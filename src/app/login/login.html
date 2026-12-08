@@ -1,6 +1,17 @@
-<h2>Patient Login</h2>
+<main class="login-page">
+  <section class="login-card" aria-labelledby="login-title">
+    <a class="back-link" routerLink="/">← Back to home</a>
+    <h1 id="login-title">Patient Login</h1>
+    <p>Sign in to manage your appointments and patient details.</p>
 
-<input placeholder="Username">
-<input type="password" placeholder="Password">
+    <form>
+      <label for="username">Username</label>
+      <input id="username" name="username" type="text" autocomplete="username" required>
 
-<button>Login</button>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+
+      <button type="submit">Login</button>
+    </form>
+  </section>
+</main>
